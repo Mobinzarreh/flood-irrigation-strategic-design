@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article."
+title: "Strategic design of flood irrigation networks: reproduction code"
+authors:
+  - family-names: Zarreh
+    given-names: Mobin
+license: MIT
+repository-code: "https://github.com/Mobinzarreh/flood-irrigation-strategic-design"
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Zarreh
+      given-names: Mobin
+    - family-names: Grogan
+      given-names: Paul T.
+  title: "Strategic Engineering Design in Water Infrastructure: A Game-Theoretic Approach and Network Topology for Flood Irrigation Systems"
+  journal: "Water Resources Management"
+  volume: 39
+  start: 7263
+  end: 7281
+  year: 2025
+  doi: "10.1007/s11269-025-04296-2"

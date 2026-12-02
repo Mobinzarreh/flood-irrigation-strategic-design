@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+
+# every individual run (large); regenerate with scripts/run_abm.py --save-runs
+results/runs/
+
+# original outputs (65 MB each) and working notebooks, kept locally for provenance
+reference/original_abm_outputs/Scenari_*.csv
+reference/original_notebooks/
